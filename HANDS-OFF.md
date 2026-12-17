@@ -5,7 +5,9 @@ aquí, no lo hagas: pregunta primero.
 
 ## Autoría y licencia (intocable)
 
-- **Autor:** Sergi Garcia Barea · [mejoratudocencia.es](https://mejoratudocencia.es)
+- **Autor:** Sergi Garcia Barea · [mejoratudocencia.es](https://mejoratudocencia.es). Es el único autor y
+  contribuidor del proyecto: no añadas otros contribuidores, coautores ni avisos de herramientas en
+  el código, la documentación ni los mensajes de commit.
 - **Licencia:** GNU Affero General Public License v3.0 o posterior (AGPL-3.0-or-later), texto en
   `LICENSE`.
 - El aviso `© 2026 Sergi Garcia Barea · mejoratudocencia.es · AGPL-3.0` aparece en el pie de la
@@ -17,7 +19,7 @@ aquí, no lo hagas: pregunta primero.
 
 - `vendor/` (sql.js y el WASM): es código de terceros con su propia licencia.
 - `LICENSE`, el copyright y los enlaces a `mejoratudocencia.es`.
-- El contenido didáctico de los 44 retos (`data.js`): enunciados, pistas y soluciones.
+- El contenido didáctico de los 86 retos (`data.js`): enunciados, pistas y soluciones.
 - Los datos de ejemplo (`seed`) si el cambio altera resultados esperados ya publicados.
 
 ## Sí se puede

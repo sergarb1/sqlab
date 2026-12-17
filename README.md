@@ -1,6 +1,6 @@
 # SQLab
 
-![Cabecera de SQLab: 44 retos de SQL con SQLite real en el navegador](assets/banner.png)
+![Cabecera de SQLab: 86 retos de SQL con SQLite real en el navegador](assets/banner.png)
 
 **En línea:** <https://sergarb1.github.io/sqlab/> · **Código:** <https://github.com/sergarb1/sqlab>
 
@@ -29,9 +29,12 @@ enviar consultas a ningún servidor.
 
 ## Qué incluye
 
-- **44 retos** en cuatro niveles (Fácil, Medio, Avanzado y ⭐ Reto 10) sobre una base de datos de
-  tienda con 7 tablas relacionadas: `clientes`, `productos`, `categorias`, `pedidos`,
-  `lineas_pedido`, `empleados`, `departamentos` y `departamentos`.
+- **86 retos** en cuatro niveles (Fácil, Medio, Avanzado y ⭐ Reto 10) sobre una base de datos de
+  tienda con 10 tablas relacionadas: `clientes`, `productos`, `categorias`, `proveedores`,
+  `pedidos`, `lineas_pedido`, `envios`, `resenas`, `empleados` y `departamentos`. Los retos cubren
+  filtros, agregación, `JOIN`, subconsultas, `UNION`/`INTERSECT`/`EXCEPT`, `CASE`, funciones de
+  fecha, CTE (incluida una recursiva) y funciones de ventana (`ROW_NUMBER`, `RANK`, `NTILE`,
+  `LAG` y medias móviles).
 - **Corrección automática**: tu consulta se ejecuta de verdad y su resultado se compara con el de
   la solución oficial (calculado en tiempo de ejecución). El orden solo cuenta cuando el enunciado
   lo exige, y se toleran empates.
@@ -133,7 +136,7 @@ Añade un objeto a `exercises` en `data.js`:
 
 ```js
 {
-  id: 'm15', level: 2, title: 'Título corto',
+  id: 'm27', level: 2, title: 'Título corto',
   prompt: 'Enunciado con las columnas esperadas.',
   tables: ['pedidos'], hint: 'Pista opcional.',
   lesson: 'Idea que se aprende al resolverlo.',

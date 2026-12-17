@@ -4,7 +4,7 @@ Guía para agentes de código y colaboradores que trabajen en este repositorio.
 
 ## Proyecto
 
-**SQLab** es un laboratorio de práctica de SQL que se ejecuta entero en el navegador: 44 retos
+**SQLab** es un laboratorio de práctica de SQL que se ejecuta entero en el navegador: 86 retos
 autocorregidos, laboratorio libre y progreso local sobre una base de datos de tienda. No hay
 backend: SQLite viaja como WebAssembly.
 
@@ -19,6 +19,8 @@ GNU Affero General Public License v3.0 o posterior (**AGPL-3.0-or-later**). Text
 
 - Conserva el copyright y el enlace a <https://mejoratudocencia.es> en el pie de la web, el README,
   este archivo y las cabeceras de `app.js`, `data.js` y `styles.css`.
+- Sergi Garcia Barea es el único autor y contribuidor. No añadas otros contribuidores, coautores ni
+  avisos de herramientas en el código, la documentación ni los mensajes de commit.
 - No relicenses el proyecto, no quites la licencia y no publiques una versión sin ofrecer el código
   fuente a sus usuarios (requisito de la AGPL).
 - Los archivos de `vendor/` son de terceros (sql.js, MIT; SQLite, dominio público): no los edites.
